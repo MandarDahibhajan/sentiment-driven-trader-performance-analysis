@@ -1,0 +1,7 @@
+trader-sentiment-analysis/
+│
+├── analysis.ipynb
+├── README.md
+├── requirements.txt
+├── fear_greed_index.csv
+└── historical_data.csv

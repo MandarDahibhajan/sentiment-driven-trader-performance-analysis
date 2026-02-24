@@ -1,0 +1,72 @@
+# Behavioral Alpha: Trader Performance Under Fear & Greed Regimes
+
+## Overview
+
+This project analyzes how Bitcoin market sentiment (Fear vs Greed) impacts trader behavior and performance using Hyperliquid trading data.
+
+The objective is to uncover behavioral patterns and derive actionable strategy insights based on sentiment-driven market regimes.
+
+---
+
+## Methodology
+
+1. Data Cleaning & Alignment
+   - Converted timestamps to daily level
+   - Merged trading activity with sentiment classification
+   - Ensured correct mapping of trades to sentiment regimes
+
+2. SQL-Based Aggregation
+   - Daily PnL per trader
+   - Win rate calculation
+   - Trade frequency analysis
+   - Segment-based performance evaluation
+
+3. Behavioral Segmentation
+   - High vs Low activity traders
+   - Sentiment-regime performance comparison
+
+---
+
+## Key Findings
+
+### 1. Mean vs Median Distortion
+Average daily PnL is heavily skewed by large outliers. Median analysis provides a more accurate representation of typical trader behavior.
+
+### 2. Sentiment Matters
+- Median profitability is highest during **Fear** regimes.
+- Win rate peaks during **Extreme Greed** (~44%).
+- Extreme Fear shows the weakest performance across metrics.
+
+### 3. Behavioral Intensity
+Trade volume is highest during Fear periods, suggesting volatility-driven participation increases.
+
+### 4. Segmentation Insight
+High-activity traders generate consistent median profits across most regimes, while low-activity traders exhibit near-zero median profitability.
+
+---
+
+## Strategy Implications
+
+1. During Extreme Fear:
+   - Reduce exposure or adopt defensive positioning.
+   - Profitability and win rates decline sharply.
+
+2. During Fear regimes:
+   - Active traders may increase participation to capitalize on volatility.
+
+These recommendations are grounded in empirical behavioral patterns observed in the dataset.
+
+---
+
+## Tools Used
+
+- Python
+- Pandas
+- SQLite (SQL-based aggregation)
+- Matplotlib / Seaborn
+
+---
+
+## How to Run
+
+1. Install dependencies:
